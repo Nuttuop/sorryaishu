@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Message for You</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #fff5f8;
+            color: #4a4a4a;
+            scroll-behavior: smooth;
+        }
+        section {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+        }
+        .hero {
+            background: linear-gradient(135deg, #ffd1dc 0%, #ffffff 100%);
+        }
+        h1 { font-size: 3rem; color: #d63384; margin-bottom: 10px; }
+        p { font-size: 1.2rem; max-width: 600px; line-height: 1.6; }
+        .created-by {
+            font-style: italic;
+            color: #888;
+            margin-top: 20px;
+        }
+        .btn {
+            margin-top: 30px;
+            padding: 12px 30px;
+            background: #d63384;
+            color: white;
+            text-decoration: none;
+            border-radius: 25px;
+            transition: 0.3s;
+            box-shadow: 0 4px 15px rgba(214, 51, 132, 0.3);
+        }
+        .btn:hover { transform: scale(1.05); background: #b02a6b; }
+        .message-box {
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            border: 1px solid #ffe1e9;
+        }
+    </style>
+</head>
+<body>
+
+    <section class="hero">
+        <h1>For My Best Friend</h1>
+        <p>I built this space just for you, because some things are too important for a simple text.</p>
+        <div class="created-by">Created with heart by Naitik</div>
+        <a href="#apology" class="btn">Please Open This</a>
+    </section>
+
+    <section id="apology">
+        <div class="message-box">
+            <h1>I'm Truly Sorry</h1>
+            <p>
+                To my closest person,<br><br>
+                I’ve been thinking a lot about how much our friendship means to me. 
+                I hate that I’ve caused any distance between us. You deserve the best 
+                version of me, and I’m sorry I fell short of that.
+            </p>
+            <p><strong>Will you please forgive me and let us start fresh?</strong></p>
+            <div style="font-size: 2rem;">✨ 🌸 ✨</div>
+        </div>
+    </section>
+
+</body>
+</html>
